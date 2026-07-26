@@ -169,6 +169,7 @@
 	"about.license": "License",
 	"about.n8nLicense": "Sustainable Use License + n8n Enterprise License",
 	"about.n8nVersion": "n8n Version",
+	"about.distribution": "Distribution",
 	"about.sourceCode": "Source Code",
 	"about.instanceID": "Instance ID",
 	"about.debug.title": "Debug",

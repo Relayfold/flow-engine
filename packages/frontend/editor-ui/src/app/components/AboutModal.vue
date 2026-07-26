@@ -77,6 +77,14 @@ const copyDebugInfoToClipboard = async () => {
 				</ElRow>
 				<ElRow>
 					<ElCol :span="8" class="info-name">
+						<N8nText>{{ i18n.baseText('about.distribution') }}</N8nText>
+					</ElCol>
+					<ElCol :span="16">
+						<N8nText>relayfold</N8nText>
+					</ElCol>
+				</ElRow>
+				<ElRow>
+					<ElCol :span="8" class="info-name">
 						<N8nText>{{ i18n.baseText('about.sourceCode') }}</N8nText>
 					</ElCol>
 					<ElCol :span="16">
