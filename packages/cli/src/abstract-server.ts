@@ -128,6 +128,13 @@ export abstract class AbstractServer {
 
 		// Read incoming data into `rawBody`
 		this.app.use(rawBodyReader);
+
+		// relayfold: identify which custom-patches build is actually serving
+		// requests, so a deploy can be verified from the outside with `curl -I`.
+		this.app.use((_req, res, next) => {
+			res.setHeader('X-Flow-Build', process.env.FLOW_BUILD_SHA ?? 'unknown');
+			next();
+		});
 	}
 
 	private setupDevMiddlewares() {
